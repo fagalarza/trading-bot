@@ -1,0 +1,5 @@
+ccxt
+telethon
+python-dotenv
+pandas
+PyYAML
